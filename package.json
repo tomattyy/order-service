@@ -6,7 +6,7 @@
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
-    "dev": "",
+    "dev": "node --watch index.js",
     "build": "node -e \"console.log('Build concluído')\"",
     "lint": "oxlint .",
     "preview": "node index.js",
