@@ -5,7 +5,6 @@
   "description": "Order MicroService",
   "main": "index.js",
   "type": "commonjs",
-
   "scripts": {
     "dev": "",
     "build": "node -e \"console.log('Build concluído')\"",
@@ -13,7 +12,6 @@
     "preview": "node index.js",
     "test": "jest --coverage"
   },
-
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.2.1"
